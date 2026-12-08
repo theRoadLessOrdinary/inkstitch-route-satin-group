@@ -1,5 +1,7 @@
 # Route Satin Group
 
+**Made for [Ink/Stitch](https://inkstitch.org) machine embroidery.**
+
 An Inkscape extension for [Ink/Stitch](https://inkstitch.org) satin columns. It sets the stitch direction and order of the satin columns in a group, and adds travel paths and trims, so that the needle never jumps outside the design or across work that is already stitched.
 
 ![Route Satin Group demo](docs/demo.gif)
